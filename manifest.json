@@ -1,0 +1,9 @@
+{
+    "display_name": "简易系统运行信息插件",
+    "plugin_id": "sysinfo_plugin",
+    "version": "1.0.0",
+    "author": "KiraAI+znq19",
+    "description": "提供 get_sysinfo 工具，可自然语言查询设备CPU、内存、磁盘、网络等运行状态。",
+    "repo": "https://github.com/znq19/KiraAI_sysinfo_plugin",
+    "tags": ["system", "monitor", "tool"]
+}
